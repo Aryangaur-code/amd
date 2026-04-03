@@ -211,5 +211,6 @@ Computer Science Engineering | AI Enthusiast
 ## ⭐ Acknowledgment
 
 Built using **Google Antigravity** for rapid prototyping and intelligent system design.
-
----
+http://localhost:3000/patient-hub
+http://localhost:3000/doctor-dashboard
+http://localhost:3000/evaluation
